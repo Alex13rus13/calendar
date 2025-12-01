@@ -1,0 +1,293 @@
+INFO: 2025/11/26 09:26:41 cmd.go:33: list
+INFO: 2025/11/26 09:26:41 cmd.go:49: list
+INFO: 2025/11/26 09:27:00 cmd.go:33: help
+INFO: 2025/11/26 09:27:00 cmd.go:49: help
+INFO: 2025/11/26 09:27:31 cmd.go:33: 
+INFO: 2025/11/26 09:28:40 cmd.go:33: 
+INFO: 2025/11/26 09:28:53 cmd.go:33: help
+INFO: 2025/11/26 09:28:53 cmd.go:50: help
+INFO: 2025/11/26 09:31:23 cmd.go:33: add "1111" ""2023/10/11 01:00" "low"
+ERROR: 2025/11/26 09:31:23 cmd.go:44: Data collection error: %v
+INFO: 2025/11/26 09:35:22 cmd.go:33: 
+INFO: 2025/11/26 09:35:26 cmd.go:33: add "333" "2020/06/11 21:00" "high"
+INFO: 2025/11/26 09:35:26 cmd.go:50: add
+INFO: 2025/11/26 09:35:26 cmd.go:73: Event %s added
+INFO: 2025/11/26 09:35:32 cmd.go:33: 
+INFO: 2025/11/26 09:35:56 cmd.go:33: remind "333" 
+INFO: 2025/11/26 09:35:56 cmd.go:50: remind
+INFO: 2025/11/26 10:41:39 cmd.go:33: list
+INFO: 2025/11/26 10:41:39 cmd.go:50: list
+INFO: 2025/11/26 10:42:07 cmd.go:33: cmd
+INFO: 2025/11/26 10:42:07 cmd.go:50: cmd
+INFO: 2025/11/26 10:42:38 cmd.go:33: remove
+INFO: 2025/11/26 10:42:38 cmd.go:50: remove
+INFO: 2025/11/26 10:42:38 cmd.go:80: Format: remove "event name"
+INFO: 2025/11/26 10:42:54 cmd.go:33: cmd
+INFO: 2025/11/26 10:42:54 cmd.go:50: cmd
+INFO: 2025/11/26 10:44:45 cmd.go:33: remind "123"
+INFO: 2025/11/26 10:44:45 cmd.go:50: remind
+INFO: 2025/11/26 10:44:45 cmd.go:126: Format: remind "event name" "message""time duration"
+INFO: 2025/11/26 10:46:08 cmd.go:33: stop
+INFO: 2025/11/26 10:46:08 cmd.go:50: stop
+INFO: 2025/11/26 10:46:08 cmd.go:149: Format: remind "event name" "message""time duration"
+INFO: 2025/11/26 10:47:54 cmd.go:33: exit
+INFO: 2025/11/26 10:47:54 cmd.go:50: exit
+INFO: 2025/11/26 10:48:07 cmd.go:33: stop
+INFO: 2025/11/26 10:48:07 cmd.go:50: stop
+INFO: 2025/11/26 10:48:07 cmd.go:149: Format: stop remind "event name"
+INFO: 2025/11/26 10:48:28 cmd.go:33: stop remind "333"
+INFO: 2025/11/26 10:48:28 cmd.go:50: stop
+INFO: 2025/11/26 10:50:46 cmd.go:33: list
+INFO: 2025/11/26 10:50:46 cmd.go:50: list
+INFO: 2025/11/26 10:51:14 cmd.go:33: add "111" "2020/06/11 21:00" "high"
+INFO: 2025/11/26 10:51:14 cmd.go:50: add
+INFO: 2025/11/26 10:51:14 cmd.go:73: Event %s added
+INFO: 2025/11/26 10:51:19 cmd.go:33: list
+INFO: 2025/11/26 10:51:19 cmd.go:50: list
+INFO: 2025/11/26 10:52:51 cmd.go:33: remind "111" "Hi" "30s"
+INFO: 2025/11/26 10:52:51 cmd.go:50: remind
+INFO: 2025/11/26 10:52:51 cmd.go:142: For event %q, a reminder has been set with the message %q, via %s
+INFO: 2025/11/26 10:53:08 cmd.go:33: stop remind "111"
+INFO: 2025/11/26 10:53:08 cmd.go:50: stop
+INFO: 2025/11/26 10:53:08 cmd.go:169: Event reminders %s, deleted
+INFO: 2025/11/26 10:53:57 cmd.go:33: remind "111" "Hi" "30s"
+INFO: 2025/11/26 10:53:57 cmd.go:50: remind
+INFO: 2025/11/26 10:53:57 cmd.go:142: For event %q, a reminder has been set with the message %q, via %s
+INFO: 2025/11/26 10:54:27 cmd.go:239: We remind you ! %v :
+INFO: 2025/11/26 10:54:46 cmd.go:33: 
+INFO: 2025/11/26 10:56:57 cmd.go:33: cmd
+INFO: 2025/11/26 10:56:57 cmd.go:50: cmd
+INFO: 2025/11/26 10:57:52 cmd.go:33: exit
+INFO: 2025/11/26 10:57:52 cmd.go:50: exit
+INFO: 2025/11/26 10:59:53 cmd.go:33: cmd
+INFO: 2025/11/26 10:59:53 cmd.go:50: cmd
+INFO: 2025/11/26 10:59:59 cmd.go:33: exit
+INFO: 2025/11/26 10:59:59 cmd.go:50: exit
+INFO: 2025/11/26 11:01:38 cmd.go:33: 
+INFO: 2025/11/26 11:01:43 cmd.go:33: cmd
+INFO: 2025/11/26 11:01:43 cmd.go:50: cmd
+INFO: 2025/11/26 11:01:48 cmd.go:33: list
+INFO: 2025/11/26 11:01:48 cmd.go:50: list
+INFO: 2025/11/26 11:02:47 cmd.go:33: add "333" "2020/06/11 21:00" "high"
+INFO: 2025/11/26 11:02:47 cmd.go:50: add
+INFO: 2025/11/26 11:02:47 cmd.go:73: Event %s added
+INFO: 2025/11/26 11:02:50 cmd.go:33: list
+INFO: 2025/11/26 11:02:50 cmd.go:50: list
+INFO: 2025/11/26 11:04:06 cmd.go:33: exit
+INFO: 2025/11/26 11:04:06 cmd.go:50: exit
+INFO: 2025/11/26 11:04:18 cmd.go:33: list
+INFO: 2025/11/26 11:04:18 cmd.go:50: list
+INFO: 2025/11/26 11:04:36 cmd.go:33: cmd
+INFO: 2025/11/26 11:04:36 cmd.go:50: cmd
+INFO: 2025/11/26 11:04:46 cmd.go:33: exit
+INFO: 2025/11/26 11:04:46 cmd.go:50: exit
+INFO: 2025/11/27 09:58:00 cmd.go:33: list
+INFO: 2025/11/27 09:58:00 cmd.go:50: list
+INFO: 2025/11/27 09:58:38 cmd.go:33: remind "333" "hi" "30s"
+INFO: 2025/11/27 09:58:38 cmd.go:50: remind
+INFO: 2025/11/27 09:58:38 cmd.go:142: For event %q, a reminder has been set with the message %q, via %s
+INFO: 2025/11/27 09:58:49 cmd.go:33: show remind
+INFO: 2025/11/27 09:58:49 cmd.go:50: show
+INFO: 2025/11/27 09:59:08 cmd.go:248: We remind you ! %v :
+INFO: 2025/11/27 09:59:44 cmd.go:33: 
+INFO: 2025/11/27 09:59:54 cmd.go:33: exit
+INFO: 2025/11/27 09:59:54 cmd.go:50: exit
+INFO: 2025/11/27 15:23:05 cmd.go:35: list
+INFO: 2025/11/27 15:23:05 cmd.go:52: list
+INFO: 2025/11/27 15:23:36 cmd.go:35: add add "333" "2020/06/11 21:00" "high"
+INFO: 2025/11/27 15:23:36 cmd.go:52: add
+ERROR: 2025/11/27 15:23:36 cmd.go:71: Error adding:%v
+INFO: 2025/11/27 15:23:48 cmd.go:35: 
+INFO: 2025/11/27 15:24:16 cmd.go:35: add "333" "2020/06/11 21:00" "high"
+INFO: 2025/11/27 15:24:16 cmd.go:52: add
+INFO: 2025/11/27 15:24:16 cmd.go:75: Event %s added
+INFO: 2025/11/27 15:24:19 cmd.go:35: list
+INFO: 2025/11/27 15:24:19 cmd.go:52: list
+INFO: 2025/11/27 15:24:52 cmd.go:35: remove "333"
+INFO: 2025/11/27 15:24:52 cmd.go:52: remove
+INFO: 2025/11/27 15:30:58 cmd.go:35: list
+INFO: 2025/11/27 15:30:58 cmd.go:52: list
+INFO: 2025/11/27 15:31:16 cmd.go:35: add "333" "2020/06/11 21:00" "high"
+INFO: 2025/11/27 15:31:16 cmd.go:52: add
+INFO: 2025/11/27 15:31:16 cmd.go:75: Event %s added
+INFO: 2025/11/27 15:31:19 cmd.go:35: list
+INFO: 2025/11/27 15:31:19 cmd.go:52: list
+INFO: 2025/11/27 15:31:25 cmd.go:35: remove "333"
+INFO: 2025/11/27 15:31:25 cmd.go:52: remove
+INFO: 2025/11/27 15:31:53 cmd.go:103: Deleted: %s
+INFO: 2025/11/27 15:32:02 cmd.go:35: list
+INFO: 2025/11/27 15:32:02 cmd.go:52: list
+INFO: 2025/11/27 15:32:51 cmd.go:35: exit
+INFO: 2025/11/27 15:32:51 cmd.go:52: exit
+INFO: 2025/11/27 15:33:00 cmd.go:35: list
+INFO: 2025/11/27 15:33:00 cmd.go:52: list
+INFO: 2025/11/27 15:33:08 cmd.go:35: add "333" "2020/06/11 21:00" "high"
+INFO: 2025/11/27 15:33:08 cmd.go:52: add
+INFO: 2025/11/27 15:33:08 cmd.go:75: Event %s added
+INFO: 2025/11/27 15:33:11 cmd.go:35: add "333" "2020/06/11 21:00" "high"
+INFO: 2025/11/27 15:33:11 cmd.go:52: add
+INFO: 2025/11/27 15:33:11 cmd.go:75: Event %s added
+INFO: 2025/11/27 15:33:14 cmd.go:35: list
+INFO: 2025/11/27 15:33:14 cmd.go:52: list
+INFO: 2025/11/27 15:33:17 cmd.go:35: exit
+INFO: 2025/11/27 15:33:17 cmd.go:52: exit
+INFO: 2025/11/27 15:33:25 cmd.go:35: list
+INFO: 2025/11/27 15:33:25 cmd.go:52: list
+INFO: 2025/11/27 15:33:31 cmd.go:35: remove "333"
+INFO: 2025/11/27 15:33:31 cmd.go:52: remove
+INFO: 2025/11/27 15:33:58 cmd.go:103: Deleted: %s
+INFO: 2025/11/27 15:34:06 cmd.go:35: list
+INFO: 2025/11/27 15:34:06 cmd.go:52: list
+INFO: 2025/11/27 15:34:19 cmd.go:35: exit
+INFO: 2025/11/27 15:34:19 cmd.go:52: exit
+INFO: 2025/11/27 15:36:24 cmd.go:35: list
+INFO: 2025/11/27 15:36:24 cmd.go:52: list
+INFO: 2025/11/27 15:36:35 cmd.go:35: add "333" "2020/06/11 21:00" "high"
+INFO: 2025/11/27 15:36:35 cmd.go:52: add
+INFO: 2025/11/27 15:36:35 cmd.go:75: Event %s added
+INFO: 2025/11/27 15:36:43 cmd.go:35: 
+INFO: 2025/11/27 15:37:19 cmd.go:35: remove "333"
+INFO: 2025/11/27 15:37:19 cmd.go:52: remove
+INFO: 2025/11/27 15:37:55 cmd.go:103: Deleted: %s
+INFO: 2025/11/27 15:37:59 cmd.go:35: 
+INFO: 2025/11/27 15:38:02 cmd.go:35: 
+INFO: 2025/11/27 15:41:01 cmd.go:35: exit
+INFO: 2025/11/27 15:41:01 cmd.go:52: exit
+INFO: 2025/11/27 15:55:19 cmd.go:35: list
+INFO: 2025/11/27 15:55:19 cmd.go:52: list
+INFO: 2025/11/27 15:57:07 cmd.go:35: exit
+INFO: 2025/11/27 15:57:07 cmd.go:52: exit
+INFO: 2025/11/27 15:57:17 cmd.go:35: list
+INFO: 2025/11/27 15:57:17 cmd.go:52: list
+INFO: 2025/11/27 15:57:37 cmd.go:35: remove 
+INFO: 2025/11/27 15:57:37 cmd.go:52: remove
+INFO: 2025/11/27 15:57:37 cmd.go:82: Format: remove "event name"
+INFO: 2025/11/27 15:57:48 cmd.go:35: remove "333"
+INFO: 2025/11/27 15:57:48 cmd.go:52: remove
+INFO: 2025/11/27 15:58:40 cmd.go:103: Deleted: %s
+INFO: 2025/11/27 15:59:31 cmd.go:35: list
+INFO: 2025/11/27 15:59:31 cmd.go:52: list
+INFO: 2025/11/27 15:59:55 cmd.go:35: exit
+INFO: 2025/11/27 15:59:55 cmd.go:52: exit
+INFO: 2025/11/27 16:18:54 cmd.go:35: list
+INFO: 2025/11/27 16:18:54 cmd.go:52: list
+INFO: 2025/11/27 16:19:01 cmd.go:35: add "333" "2020/06/11 21:00" "high"
+INFO: 2025/11/27 16:19:01 cmd.go:52: add
+INFO: 2025/11/27 16:19:01 cmd.go:75: Event %s added
+INFO: 2025/11/27 16:19:04 cmd.go:35: add "333" "2020/06/11 21:00" "high"
+INFO: 2025/11/27 16:19:04 cmd.go:52: add
+INFO: 2025/11/27 16:19:04 cmd.go:75: Event %s added
+INFO: 2025/11/27 16:19:09 cmd.go:35: remove "333"
+INFO: 2025/11/27 16:19:09 cmd.go:52: remove
+INFO: 2025/11/27 16:19:15 cmd.go:104: Deleted: %s
+INFO: 2025/11/27 16:19:23 cmd.go:35: list
+INFO: 2025/11/27 16:19:23 cmd.go:52: list
+INFO: 2025/11/27 16:21:22 cmd.go:35: exit
+INFO: 2025/11/27 16:21:22 cmd.go:52: exit
+INFO: 2025/11/27 16:21:30 cmd.go:35: list
+INFO: 2025/11/27 16:21:30 cmd.go:52: list
+INFO: 2025/11/27 16:21:43 cmd.go:35: remove "222"
+INFO: 2025/11/27 16:21:43 cmd.go:52: remove
+ERROR: 2025/11/27 16:22:30 cmd.go:97: Deletion error:%v
+INFO: 2025/11/27 16:23:31 cmd.go:35: exit
+INFO: 2025/11/27 16:23:31 cmd.go:52: exit
+INFO: 2025/11/27 16:23:53 cmd.go:35: list
+INFO: 2025/11/27 16:23:53 cmd.go:52: list
+INFO: 2025/11/27 16:24:00 cmd.go:35: remove "333"
+INFO: 2025/11/27 16:24:00 cmd.go:52: remove
+ERROR: 2025/11/27 16:24:07 cmd.go:97: Deletion error:%v
+INFO: 2025/11/27 16:24:54 cmd.go:35: remove "333"
+INFO: 2025/11/27 16:24:54 cmd.go:52: remove
+ERROR: 2025/11/27 16:24:58 cmd.go:97: Deletion error:%v
+INFO: 2025/11/27 16:27:02 cmd.go:35: exit
+INFO: 2025/11/27 16:27:02 cmd.go:52: exit
+INFO: 2025/11/27 16:27:10 cmd.go:35: list
+INFO: 2025/11/27 16:27:10 cmd.go:52: list
+INFO: 2025/11/27 16:27:20 cmd.go:35: remove "333"
+INFO: 2025/11/27 16:27:20 cmd.go:52: remove
+ERROR: 2025/11/27 16:27:24 cmd.go:100: Deletion error:%v
+INFO: 2025/11/27 16:28:30 cmd.go:35: exit
+INFO: 2025/11/27 16:28:30 cmd.go:52: exit
+INFO: 2025/11/27 16:28:39 cmd.go:35: list
+INFO: 2025/11/27 16:28:39 cmd.go:52: list
+INFO: 2025/11/27 16:28:45 cmd.go:35: remove "333"
+INFO: 2025/11/27 16:28:45 cmd.go:52: remove
+INFO: 2025/11/27 16:29:08 cmd.go:35: remove "33"
+INFO: 2025/11/27 16:29:08 cmd.go:52: remove
+INFO: 2025/11/27 16:29:21 cmd.go:35: remove "333"
+INFO: 2025/11/27 16:29:21 cmd.go:52: remove
+INFO: 2025/11/27 16:47:21 cmd.go:35: exit
+INFO: 2025/11/27 16:47:21 cmd.go:52: exit
+INFO: 2025/11/27 16:47:36 cmd.go:35: list
+INFO: 2025/11/27 16:47:36 cmd.go:52: list
+INFO: 2025/11/27 16:47:46 cmd.go:35: remove "111"
+INFO: 2025/11/27 16:47:46 cmd.go:52: remove
+INFO: 2025/11/27 16:47:46 cmd.go:89: The event does not exist
+INFO: 2025/11/27 16:48:32 cmd.go:35: exit
+INFO: 2025/11/27 16:48:32 cmd.go:52: exit
+INFO: 2025/11/27 16:48:41 cmd.go:35: list
+INFO: 2025/11/27 16:48:41 cmd.go:52: list
+INFO: 2025/11/27 16:48:49 cmd.go:35: remove "111"
+INFO: 2025/11/27 16:48:49 cmd.go:52: remove
+INFO: 2025/11/27 16:48:49 cmd.go:90: The event does not exist
+INFO: 2025/11/27 16:49:00 cmd.go:35: remove "333"
+INFO: 2025/11/27 16:49:00 cmd.go:52: remove
+INFO: 2025/11/27 16:49:34 cmd.go:35: 
+INFO: 2025/11/27 16:49:55 cmd.go:35: remove "333"
+INFO: 2025/11/27 16:49:55 cmd.go:52: remove
+INFO: 2025/11/27 17:03:36 cmd.go:35: exit
+INFO: 2025/11/27 17:03:36 cmd.go:52: exit
+INFO: 2025/11/27 17:07:46 cmd.go:35: list
+INFO: 2025/11/27 17:07:47 cmd.go:52: list
+INFO: 2025/11/27 17:08:20 cmd.go:35: update "333" "2020/06/11 21:0" "low"
+INFO: 2025/11/27 17:08:20 cmd.go:52: update
+INFO: 2025/11/27 17:08:29 cmd.go:148: Event changed %s
+INFO: 2025/11/27 17:08:34 cmd.go:35: list
+INFO: 2025/11/27 17:08:34 cmd.go:52: list
+INFO: 2025/11/27 17:09:14 cmd.go:35: exit
+INFO: 2025/11/27 17:09:14 cmd.go:52: exit
+INFO: 2025/11/27 17:09:25 cmd.go:35: help
+INFO: 2025/11/27 17:09:25 cmd.go:52: help
+INFO: 2025/11/27 17:13:35 cmd.go:35: exit
+INFO: 2025/11/27 17:13:35 cmd.go:52: exit
+INFO: 2025/11/27 17:13:43 cmd.go:36: 
+INFO: 2025/11/27 17:13:55 cmd.go:36: 
+INFO: 2025/11/27 17:14:02 cmd.go:36: list
+INFO: 2025/11/27 17:14:02 cmd.go:53: list
+INFO: 2025/11/27 17:15:33 cmd.go:36: exit
+INFO: 2025/11/27 17:15:33 cmd.go:53: exit
+INFO: 2025/11/27 17:15:51 cmd.go:35: list
+INFO: 2025/11/27 17:15:52 cmd.go:52: list
+INFO: 2025/11/27 17:15:59 cmd.go:35: remove "333"
+INFO: 2025/11/27 17:15:59 cmd.go:52: remove
+ERROR: 2025/11/27 17:15:59 cmd.go:105: Deletion error:%v
+INFO: 2025/11/27 17:16:01 cmd.go:35: 
+INFO: 2025/11/27 17:16:33 cmd.go:35: exit
+INFO: 2025/11/27 17:16:33 cmd.go:52: exit
+INFO: 2025/11/27 19:10:05 cmd.go:35: exit
+INFO: 2025/11/27 19:10:05 cmd.go:52: exit
+INFO: 2025/11/27 20:46:29 cmd.go:35: 
+INFO: 2025/11/27 20:46:38 cmd.go:35: list
+INFO: 2025/11/27 20:46:38 cmd.go:52: list
+INFO: 2025/11/27 20:46:59 cmd.go:35: add "5555" "2020/06/11 21:00" "low"
+INFO: 2025/11/27 20:46:59 cmd.go:52: add
+INFO: 2025/11/27 20:46:59 cmd.go:75: Event %s added
+INFO: 2025/11/27 20:47:03 cmd.go:35: 
+INFO: 2025/11/27 20:47:07 cmd.go:35: exit
+INFO: 2025/11/27 20:47:07 cmd.go:52: exit
+INFO: 2025/11/28 11:40:08 cmd.go:35: list
+INFO: 2025/11/28 11:40:08 cmd.go:52: list
+INFO: 2025/11/28 11:40:31 cmd.go:35: exit
+INFO: 2025/11/28 11:40:31 cmd.go:52: exit
+INFO: 2025/11/28 12:16:35 cmd.go:35: exit
+INFO: 2025/11/28 12:16:35 cmd.go:52: exit
+INFO: 2025/11/28 13:05:01 cmd.go:35: exit
+INFO: 2025/11/28 13:05:01 cmd.go:52: exit
+INFO: 2025/12/01 10:52:08 cmd.go:35: exit
+INFO: 2025/12/01 10:52:08 cmd.go:52: exit
+INFO: 2025/12/01 10:57:43 cmd.go:35: exit
+INFO: 2025/12/01 10:57:43 cmd.go:52: exit
+INFO: 2025/12/01 11:03:17 cmd.go:35: exit
+INFO: 2025/12/01 11:03:17 cmd.go:52: exit
+INFO: 2025/12/01 11:03:50 cmd.go:35: exit
+INFO: 2025/12/01 11:03:50 cmd.go:52: exit
